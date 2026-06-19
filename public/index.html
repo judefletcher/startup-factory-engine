@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Startup Factory — Opportunity Engine</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">◆</span>
+        <div>
+          <h1>Startup Factory</h1>
+          <p class="tagline">Opportunity discovery engine</p>
+        </div>
+      </div>
+      <div class="status">
+        <span id="status-dot" class="dot idle"></span>
+        <span id="status-text">idle</span>
+      </div>
+    </header>
+
+    <section class="controls">
+      <button id="btn-run" class="btn primary">▶ Run full pipeline</button>
+      <button id="btn-import" class="btn accent">＋ Import data</button>
+      <button id="btn-classify" class="btn">Classify</button>
+      <button id="btn-score" class="btn">Score</button>
+      <button id="btn-ingest" class="btn ghost">Ingest (API)</button>
+      <button id="btn-seed" class="btn ghost">Seed samples</button>
+      <button id="btn-digest" class="btn ghost">Download digest</button>
+      <span id="toast" class="toast"></span>
+    </section>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-box">
+        <div class="modal-head">
+          <h3>Import real complaints</h3>
+          <button id="modal-close" class="link">✕</button>
+        </div>
+        <p class="modal-hint">
+          Open a G2 / Capterra / Trustpilot / Reddit page in your browser, copy the
+          review/complaint text, and paste it below. Separate each complaint with a
+          <b>blank line</b> — every block becomes one signal.
+        </p>
+        <label class="field">
+          <span>Market</span>
+          <select id="import-market"></select>
+        </label>
+        <label class="field">
+          <span>Competitor / tool (optional)</span>
+          <input id="import-competitor" type="text" placeholder="e.g. AccuLynx" />
+        </label>
+        <label class="field">
+          <span>Pasted complaints</span>
+          <textarea id="import-text" rows="12" placeholder="Paste reviews here.
+
+One complaint per block.
+
+Leave a blank line between each."></textarea>
+        </label>
+        <div class="modal-actions">
+          <span id="import-count" class="modal-hint"></span>
+          <button id="import-submit" class="btn primary">Import</button>
+        </div>
+      </div>
+    </div>
+
+    <main class="layout">
+      <div class="col-main">
+        <section class="stats" id="stats"></section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Ranked opportunities</h2>
+            <span class="hint">distribution accessibility ⭐ weighted highest</span>
+          </div>
+          <div id="opportunities" class="opps"></div>
+        </section>
+      </div>
+
+      <aside class="col-side">
+        <section class="panel markets-panel">
+          <div class="panel-head"><h2>Scanning</h2></div>
+          <div id="markets" class="markets"></div>
+        </section>
+
+        <section class="panel monitor-panel">
+          <div class="panel-head">
+            <h2>Live monitor</h2>
+            <button id="btn-clear" class="link">clear</button>
+          </div>
+          <div id="monitor" class="monitor"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

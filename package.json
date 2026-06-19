@@ -1,0 +1,33 @@
+{
+  "name": "startup-factory-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lean opportunity-discovery engine v1 (internal weapon — see ../STRATEGY.md)",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "ingest": "tsx --experimental-sqlite src/cli.ts ingest",
+    "seed": "tsx --experimental-sqlite src/cli.ts seed",
+    "reset": "tsx --experimental-sqlite src/cli.ts reset",
+    "import": "tsx --experimental-sqlite src/cli.ts import",
+    "classify": "tsx --experimental-sqlite src/cli.ts classify",
+    "score": "tsx --experimental-sqlite src/cli.ts score",
+    "digest": "tsx --experimental-sqlite src/cli.ts digest",
+    "run": "tsx --experimental-sqlite src/cli.ts run",
+    "verdict": "tsx --experimental-sqlite src/cli.ts verdict",
+    "ui": "tsx --experimental-sqlite src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

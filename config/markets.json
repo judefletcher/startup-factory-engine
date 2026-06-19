@@ -1,0 +1,33 @@
+{
+  "_comment": "The verticals the engine scans. Edit freely. Each market drives Reddit/SERP/Meta queries. Start narrow — see ../../BACKLOG.md task 0.2.",
+  "markets": [
+    {
+      "tag": "roofing",
+      "label": "Roofing contractors",
+      "competitors": ["JobNimbus", "AccuLynx", "Roofr", "RoofSnap"],
+      "subreddits": ["roofing", "Construction", "smallbusiness"],
+      "keywords": ["roofing estimating software", "roofing CRM", "roof measurement app"]
+    },
+    {
+      "tag": "recruiting",
+      "label": "Recruitment agencies",
+      "competitors": ["Bullhorn", "Vincere", "JobAdder", "Loxo"],
+      "subreddits": ["recruiting", "agencyrecruiting", "humanresources"],
+      "keywords": ["recruitment agency software", "applicant tracking system", "candidate sourcing tool"]
+    },
+    {
+      "tag": "mortgage",
+      "label": "Mortgage brokers",
+      "competitors": ["Floify", "BNTouch", "Jungo", "Arive"],
+      "subreddits": ["Mortgages", "loanoriginators", "smallbusiness"],
+      "keywords": ["mortgage broker CRM", "loan origination software", "mortgage point of sale"]
+    },
+    {
+      "tag": "dental",
+      "label": "Dental practices",
+      "competitors": ["Dentrix", "Open Dental", "Curve Dental", "Eaglesoft"],
+      "subreddits": ["Dentistry", "dentalhygiene", "smallbusiness"],
+      "keywords": ["dental practice management software", "dental scheduling software"]
+    }
+  ]
+}
